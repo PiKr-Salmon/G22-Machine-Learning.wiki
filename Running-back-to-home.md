@@ -11,3 +11,4 @@
 
     >  ตัวดำเนินเรื่อง
      ชนเผ่า
+     ![](https://user-images.githubusercontent.com/141765810/270912452-6195959c-0f01-44a1-ad1b-c48658caca47.png)
