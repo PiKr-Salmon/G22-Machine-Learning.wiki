@@ -29,7 +29,8 @@
 
 
 **ลิ้งค์เข้าเกม**
->
+
+> เกมต้นแบบที่เอามาดัดแปลงใหม่ https://scratch.mit.edu/projects/888286392
 > https://drive.google.com/file/d/15FacQtn0xpkfbqGniBeppuDmnWpF-Wfk/view?usp=drive_link
 
 **หน้าที่ของแต่ละคน**
