@@ -11,17 +11,17 @@
 **ส่วนประกอบของเกม**
 1. Concept 
  *  จากการพูดคุยกันภายในกลุ่มconcept ที่ได้จะมีดังนี้
-    >  ธีม
+    >  **ธีม**
      ชนเผ่าเกี่ยวกับน้ำมั้ย วิ่งบนเกาะแล้วกระโดดข้ามสิ่งกีดขวาง
 
     >  ตัวดำเนินเรื่อง
-     ชนเผ่า
+     **ชนเผ่า**
      ![](https://user-images.githubusercontent.com/141765810/270912452-6195959c-0f01-44a1-ad1b-c48658caca47.png)
 *
-    >  ปก
+    >  **ปก**
      ![](https://user-images.githubusercontent.com/141765810/270912518-c47e523f-41ec-4484-b4e2-a0ea81cb1346.png)
 *
-    >  สถานที่
+    >  **สถานที่**
      ![](https://user-images.githubusercontent.com/141765810/270912465-f342b0cc-8a29-4e53-8fb9-97e3f0d7c6fc.png)
      ![](https://user-images.githubusercontent.com/141765810/270912474-5cc29450-47b3-4041-8498-265e9567d9f2.png)
      ![](https://user-images.githubusercontent.com/141765810/270912482-ca14064a-dc0f-45e5-aff1-693a183f128f.png)
