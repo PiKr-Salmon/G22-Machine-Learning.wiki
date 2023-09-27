@@ -1,3 +1,8 @@
+**เกมอันเดิมที่ไม่สามารถเอามาทำ Machine Learning ได้**
+
+ https://github.com/PiKr-Salmon/Scratch-Project-G-22.wiki.git
+***
+
 **เกี่ยวกับเกม**
  เกมนี้เป็นเกมแนว 2D  adventures เป้าหมายหลักของเกมนี้คือวิ่งข้ามสิ่งกีดขวางเพื่อกลับบ้าน
 
