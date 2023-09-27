@@ -1,6 +1,6 @@
 **เกมอันเดิมที่ไม่สามารถเอามาทำ Machine Learning ได้**
 
- https://github.com/PiKr-Salmon/Scratch-Project-G-22.wiki.git
+ https://github.com/PiKr-Salmon/Scratch-Project-G-22/wiki/About-of-game
 ***
 
 **เกี่ยวกับเกมที่เอามาทำใหม่**
