@@ -20,6 +20,9 @@
      ![](https://user-images.githubusercontent.com/141765810/270912491-e0218936-8424-4866-8847-191e15401edd.png)
      ![](https://user-images.githubusercontent.com/141765810/270912503-4f0bfef6-8dcb-455e-98a9-dca431c32798.png)
      
+2. อุปสรรค
+     ![](https://user-images.githubusercontent.com/141765810/270912463-174d4f63-9944-4af9-9170-a7aec12a59ec.png)
+     ![](https://user-images.githubusercontent.com/141765810/270912527-48d73aea-47e9-40d8-9e51-b10e8d9aa506.png)
 
 3. วิธีการเล่น
   * เล่นโดยการใช้ ปุ่มลูกศร ขึ้น-ซ้าย-ขวา
