@@ -12,6 +12,8 @@
     >  ตัวดำเนินเรื่อง
      ชนเผ่า
      ![](https://user-images.githubusercontent.com/141765810/270912452-6195959c-0f01-44a1-ad1b-c48658caca47.png)
+    >  ปก
+     ![](https://user-images.githubusercontent.com/141765810/270912518-c47e523f-41ec-4484-b4e2-a0ea81cb1346.png)
 
     >  สถานที่
      ![](https://user-images.githubusercontent.com/141765810/270912465-f342b0cc-8a29-4e53-8fb9-97e3f0d7c6fc.png)
