@@ -26,6 +26,10 @@
 
 3. วิธีการเล่น
   * เล่นโดยการใช้ ปุ่มลูกศร ขึ้น-ซ้าย-ขวา
+  * เดินซ้าย ![](https://user-images.githubusercontent.com/141765810/270920580-77151b04-0cca-4e87-a8b9-437eca336dbe.png)
+  * เดินขวา ![](https://user-images.githubusercontent.com/141765810/270920595-f6423892-39bd-42bc-a8fa-237f2dfcde86.png)
+  * กระโดด ![](https://user-images.githubusercontent.com/141765810/270920606-512df2a3-cf51-4d5b-aa51-87ae59a588c8.png)
+  * อยู่นิ่ง ![](https://user-images.githubusercontent.com/141765810/270920617-9495056b-55f7-47a3-a1ec-49a3d4b027c3.png)
 
 ***
 
